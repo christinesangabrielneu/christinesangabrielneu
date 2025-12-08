@@ -1,8 +1,4 @@
 ## Hi there 👋
-
-<!--
-**christinesangabrielneu/christinesangabrielneu** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
 👤 Name
 Christine Joy San Gabriel
 🎓 Education
