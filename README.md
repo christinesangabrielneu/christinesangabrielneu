@@ -7,14 +7,14 @@
 | Grade Level | Institution | Date |
 |-------------|-------------|-------|
 | 🎓 College | New Era University – Bachelor of Science in Information Technology | 2025 – Present |
-| 🎓 High School | Sablayan National High School | 2019 – 2024 |
+| 🎓 Senior High School | New Era University | 2022- 2024 |
 
 ---
 
 ## 📜 Certifications
 
-🧠 https://courses.cognitiveclass.ai/certificates/ceeb576661ad42c2af4da767b442a694  
-☁️ [Oracle Cloud Infrastructure](#)  
+🧠 [SQL and Relational Databases 101](https://courses.cognitiveclass.ai/certificates/ceeb576661ad42c2af4da767b442a694)
+☁️ [Oracle Cloud Infrastructure](https://catalog-education.oracle.com/pls/certview/sharebadge?id=698BF4ECA48544D75E0967E97E965FBF6CA909F5E781F10E3063147D9DF65881)
 🛢️ [Oracle Data Platform Foundations Associate](#)  
 🤖 [OCI AI Foundations Associate](#)
 
